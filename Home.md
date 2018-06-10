@@ -28,5 +28,5 @@ $ greenbone-nvt-sync
 $ openvasmd --rebuild --progress
 $ greenbone-certdata-sync
 $ greenbone-scapdata-sync
-$ openvasmd --update --verbose --progres
+$ openvasmd --update --verbose --progress
 ```
