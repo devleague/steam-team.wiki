@@ -9,7 +9,7 @@ Welcome to the steam-team wiki!
 * [OpenVAS Server](https://ec2-52-10-231-121.us-west-2.compute.amazonaws.com)
 
 ##### Docker Install
-Setup used the following command to create a OpenVAS Docker instance on an EC2:
+Setup used the following command to create a OpenVAS Docker instance on an EC2 using [this image](https://hub.docker.com/r/mikesplain/openvas/):
 ```
 $ mkdir openvas-data
 $ sudo docker run -d -p "443:443" -p "9390:9390" -e PUBLIC_HOSTNAME=ec2-52-10-231-121.us-west-2.compute.amazonaws.com -e OV_PASSWORD=xxx -v $(pwd)/openvas-data:/var/lib/openvas/mgr/ --name openvas-steam mikesplain/openvas:9
