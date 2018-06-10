@@ -21,3 +21,12 @@ Setup used the following command to create a OpenVAS Docker instance on an EC2 u
 $ mkdir openvas-data
 $ sudo docker run -d -p "443:443" -p "9390:9390" -e PUBLIC_HOSTNAME=ec2-52-10-231-121.us-west-2.compute.amazonaws.com -e OV_PASSWORD=xxx -v $(pwd)/openvas-data:/var/lib/openvas/mgr/ --name openvas-steam mikesplain/openvas:9
 ```
+
+After install, log into the Docker container and run the following commands:
+```
+$ greenbone-nvt-sync
+$ openvasmd --rebuild --progress
+$ greenbone-certdata-sync
+$ greenbone-scapdata-sync
+$ openvasmd --update --verbose --progres
+```
