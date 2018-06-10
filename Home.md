@@ -29,4 +29,6 @@ $ openvasmd --rebuild --progress
 $ greenbone-certdata-sync
 $ greenbone-scapdata-sync
 $ openvasmd --update --verbose --progress
+$ /etc/init.d/openvas-manager restart
+$ /etc/init.d/openvas-scanner restart
 ```
