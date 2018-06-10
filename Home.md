@@ -5,6 +5,13 @@ Welcome to the steam-team wiki!
 #### Dradis
 * [Dradis Server](http://ec2-52-10-231-121.us-west-2.compute.amazonaws.com)
 
+##### Docker Install
+Setup using the following commands to create a Dradis instance on an EC2 using [this image](https://hub.docker.com/r/ikuturso/dradis/)
+```
+$ mkdir dbdata
+$ sudo docker run -d -p80:3000 -v"$(pwd)/dbdata:/dbdata" --name dradis-steam ikuturso/dradis:latest
+```
+
 #### OpenVAS
 * [OpenVAS Server](https://ec2-52-10-231-121.us-west-2.compute.amazonaws.com)
 
